@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/youtube-clone/static/css/main.578eb4a7.css",
+    "main.js": "/youtube-clone/static/js/main.c9ab93db.js",
+    "static/js/453.535e5007.chunk.js": "/youtube-clone/static/js/453.535e5007.chunk.js",
+    "index.html": "/youtube-clone/index.html",
+    "main.578eb4a7.css.map": "/youtube-clone/static/css/main.578eb4a7.css.map",
+    "main.c9ab93db.js.map": "/youtube-clone/static/js/main.c9ab93db.js.map",
+    "453.535e5007.chunk.js.map": "/youtube-clone/static/js/453.535e5007.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.578eb4a7.css",
+    "static/js/main.c9ab93db.js"
+  ]
+}
